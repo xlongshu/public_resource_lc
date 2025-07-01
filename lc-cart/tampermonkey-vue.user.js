@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         JLC_CART_TOOL_2.0
 // @namespace    http://tampermonkey.net/
-// @version      3.5.7
+// @version      3.5.8
 // @description  购物车助手2.0
 // @author       Lx
 // @run-at       document-end
