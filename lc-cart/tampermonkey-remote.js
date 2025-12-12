@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         JLC_CART_TOOL_2.0-远程更新
+// @name         JLC_CART_TOOL_2.0-远程更新-试验阶段
 // @namespace    http://tampermonkey.net/
-// @version      3.6.2
+// @version      3.6.3
 // @description  购物车助手2.0
 // @author       Lx
 // @run-at       document-end
@@ -17,6 +17,6 @@
 // @require      https://gitee.com/mlx6_admin/public_resource_lc/raw/master/public/ajaxHookerLatest.js
 // @require      https://gitee.com/mlx6_admin/public_resource_lc/raw/master/public/lccouponcss.js
 
-// @require      https://gitee.com/mlx6_admin/public_resource_lc/raw/master/lc-cart/tampermonkey-vue.user-3_6_2.js
+// @require      https://gitee.com/mlx6_admin/public_resource_lc/raw/master/lc-cart/tampermonkey-vue.user-3_6_3.js
 
 // ==/UserScript==
