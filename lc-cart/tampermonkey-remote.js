@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         JLC_CART_TOOL_2.0-远程更新
 // @namespace    http://tampermonkey.net/
-// @version      3.6.6
+// @version      3.6.5
 // @description  购物车助手2.0
 // @author       Lx
 // @run-at       document-end
