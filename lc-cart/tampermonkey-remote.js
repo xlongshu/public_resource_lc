@@ -17,6 +17,6 @@
 // @require      https://gitee.com/mlx6_admin/public_resource_lc/raw/master/public/ajaxHookerLatest.js
 // @require      https://gitee.com/mlx6_admin/public_resource_lc/raw/master/public/lccouponcss.js
 
-// @require      https://gitee.com/mlx6_admin/public_resource_lc/raw/master/lc-cart/tampermonkey-vue.user-3_6_6.js
+// @require      https://gitee.com/mlx6_admin/public_resource_lc/raw/master/lc-cart/tampermonkey-vue.user-3_6_5.js
 
 // ==/UserScript==
