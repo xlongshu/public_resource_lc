@@ -10,6 +10,7 @@
 // @grant        GM_openInTab
 // @grant        unsafeWindow
 // @connect      szlcsc.com
+// @connect      gitee.com
 // @match        https://cart.szlcsc.com/cart/display.html**
 // @require      https://gitee.com/mlx6_admin/public_resource_lc/raw/master/public/jquery-351.js
 // @require      https://gitee.com/mlx6_admin/public_resource_lc/raw/master/public/vue.js
@@ -17,6 +18,6 @@
 // @require      https://gitee.com/mlx6_admin/public_resource_lc/raw/master/public/ajaxHookerLatest.js
 // @require      https://gitee.com/mlx6_admin/public_resource_lc/raw/master/public/lccouponcss.js
 
-// @require      https://gitee.com/mlx6_admin/public_resource_lc/raw/master/lc-cart/tampermonkey-vue.user-3_6_5.js
+// @require      https://gitee.com/mlx6_admin/public_resource_lc/raw/master/lc-cart/tampermonkey-vue.user-3_6_6.js
 
 // ==/UserScript==
