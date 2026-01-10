@@ -1,10 +1,11 @@
  // ==UserScript==
  // @name         JLC_CJ_TK_LocalData
  // @namespace    http://tampermonkey.net/
- // @version      1.2.1
+ // @version      1.2.2
  // @description  TK 离线
  // @author       123
  // @match        https://exam.kaoshixing.com/exam/exam_start/**
+ // @require      https://gitee.com/mlx6_admin/public_resource_lc/raw/master/lc-tk/tk.js
  // @license      MIT
  // ==/UserScript==
 
