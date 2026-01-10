@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name             JLC_CJ_TK_LocalData
+// @name             LC_TK
 // @namespace        http://tampermonkey.net/
 // @version          1.2.2
 // @description      TK 离线
