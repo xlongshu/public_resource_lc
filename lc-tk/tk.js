@@ -7,7 +7,7 @@
 // @original-author  Lx
 // @match            https://exam.kaoshixing.com/exam/exam_start/**
 // @require          https://gitee.com/mlx6_admin/public_resource_lc/raw/master/lc-tk/tk.js
-// @require          https://scriptcat.org/lib/5098/1.0.1/tk_data.js?sha384-n9pyC5mhArRQtWq597ZM0/m6GPX0xTe9qxmCrAbYstbtl6qrLqXhQSRAH1c2mMqD
+// @require          https://gitee.com/mlx6_admin/public_resource_lc/raw/master/lc-tk/data.js
 // @license          MIT
 // @original-license MIT
 // @original-script  https://scriptcat.org/zh-CN/script-show-page/4850
